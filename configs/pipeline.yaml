@@ -1,0 +1,34 @@
+project:
+  name: "Conduct-a-Statistical-Analysis-Using-Python"
+  dataset: "Sleep Health and Lifestyle Dataset"
+  seed: 28
+
+data:
+  dataset_path: "Sleep_health_and_lifestyle_dataset.csv"
+  id_col: "Person ID"
+  num_cols:
+    - Age
+    - Physical Activity Level
+    - Stress Level
+  categorical_cols:
+    - Gender
+    - Occupation
+    - BMI Category
+    - Blood Pressure
+  target_cols:
+    - Quality of Sleep
+    - Sleep Duration
+
+cleaning:
+  drop_duplicates: true
+  missing_flag_suffix: "_missing"
+  numeric_imputation: "median"
+  clip_quantile: 0.99
+  high_missing_threshold: 0.5
+
+eda:
+  correlation_method: "pearson"
+
+outputs:
+  figures_dir: "reports/figures"
+  tables_dir: "reports/tables"

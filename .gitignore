@@ -1,5 +1,13 @@
+# Environments & Python caches
 .venv/
-.idea/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# PyCharm / IDEs
+.idea/
+*.iml
+
+# Secrets & OS junk
+.env
+.DS_Store

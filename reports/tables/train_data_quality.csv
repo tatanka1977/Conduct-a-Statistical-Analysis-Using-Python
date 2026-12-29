@@ -1,0 +1,10 @@
+column,dtype,missing_count,missing_pct,n_unique,exceeds_missing_threshold,pct_above_clip_quantile,sample_values
+Age,int64,0,0.0,31,False,0.0,"27, 28, 29"
+BMI Category,str,0,0.0,4,False,,"Overweight, Normal, Obese"
+Blood Pressure,str,0,0.0,25,False,,"126/83, 125/80, 140/90"
+Gender,str,0,0.0,2,False,,"Male, Female"
+Occupation,str,0,0.0,11,False,,"Software Engineer, Doctor, Sales Representative"
+Physical Activity Level,int64,0,0.0,16,False,0.0,"42, 60, 30"
+Quality of Sleep,int64,0,0.0,6,False,0.0,"6, 4, 7"
+Sleep Duration,float64,0,0.0,27,False,0.0,"6.1, 6.2, 5.9"
+Stress Level,int64,0,0.0,6,False,0.0,"6, 8, 7"

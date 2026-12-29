@@ -1,0 +1,56 @@
+group1,group2,meandiff,p-adj,lower,upper,reject
+Accountant,Doctor,2.1378,0.0,1.2026,3.073,True
+Accountant,Engineer,-0.7057,0.3741,-1.661,0.2496,False
+Accountant,Lawyer,0.4692,0.9194,-0.5445,1.483,False
+Accountant,Manager,0.4054,1.0,-4.2689,5.0797,False
+Accountant,Nurse,0.9534,0.0394,0.0225,1.8842,True
+Accountant,Sales Representative,3.4054,0.0424,0.057,6.7539,True
+Accountant,Salesperson,2.4054,0.0,1.2919,3.5189,True
+Accountant,Scientist,2.4054,0.0546,-0.0223,4.8331,False
+Accountant,Software Engineer,1.4054,0.7331,-1.0223,3.8331,False
+Accountant,Teacher,-0.0696,1.0,-1.1217,0.9825,False
+Doctor,Engineer,-2.8435,0.0,-3.6418,-2.0452,True
+Doctor,Lawyer,-1.6686,0.0,-2.5359,-0.8012,True
+Doctor,Manager,-1.7324,0.9813,-6.3772,2.9124,False
+Doctor,Nurse,-1.1844,0.0,-1.9533,-0.4156,True
+Doctor,Sales Representative,1.2676,0.9772,-2.0395,4.5747,False
+Doctor,Salesperson,0.2676,0.9985,-0.7145,1.2497,False
+Doctor,Scientist,0.2676,1.0,-2.1027,2.6379,False
+Doctor,Software Engineer,-0.7324,0.9957,-3.1027,1.6379,False
+Doctor,Teacher,-2.2074,0.0,-3.1193,-1.2955,True
+Engineer,Lawyer,1.1749,0.0012,0.2859,2.0639,True
+Engineer,Manager,1.1111,0.9995,-3.5378,5.76,False
+Engineer,Nurse,1.6591,0.0,0.8659,2.4522,True
+Engineer,Sales Representative,4.1111,0.0034,0.7983,7.4239,True
+Engineer,Salesperson,3.1111,0.0,2.1099,4.1124,True
+Engineer,Scientist,3.1111,0.0014,0.7328,5.4894,True
+Engineer,Software Engineer,2.1111,0.1351,-0.2672,4.4894,False
+Engineer,Teacher,0.6361,0.4993,-0.2964,1.5686,False
+Lawyer,Manager,-0.0638,1.0,-4.725,4.5974,False
+Lawyer,Nurse,0.4841,0.7688,-0.3785,1.3467,False
+Lawyer,Sales Representative,2.9362,0.1417,-0.394,6.2663,False
+Lawyer,Salesperson,1.9362,0.0,0.8791,2.9933,True
+Lawyer,Scientist,1.9362,0.247,-0.4662,4.3385,False
+Lawyer,Software Engineer,0.9362,0.9744,-1.4662,3.3385,False
+Lawyer,Teacher,-0.5388,0.8032,-1.5311,0.4534,False
+Manager,Nurse,0.5479,1.0,-4.0959,5.1918,False
+Manager,Sales Representative,3.0,0.8243,-2.649,8.649,False
+Manager,Salesperson,2.0,0.9519,-2.6839,6.6839,False
+Manager,Scientist,2.0,0.9752,-3.1568,7.1568,False
+Manager,Software Engineer,1.0,0.9999,-4.1568,6.1568,False
+Manager,Teacher,-0.475,1.0,-5.1447,4.1947,False
+Nurse,Sales Representative,2.4521,0.3677,-0.8538,5.7579,False
+Nurse,Salesperson,1.4521,0.0001,0.4742,2.4299,True
+Nurse,Scientist,1.4521,0.6589,-0.9165,3.8206,False
+Nurse,Software Engineer,0.4521,0.9999,-1.9165,2.8206,False
+Nurse,Teacher,-1.0229,0.0132,-1.9303,-0.1156,True
+Sales Representative,Salesperson,-1.0,0.9968,-4.3618,2.3618,False
+Sales Representative,Scientist,-1.0,0.9993,-4.9945,2.9945,False
+Sales Representative,Software Engineer,-2.0,0.8722,-5.9945,1.9945,False
+Sales Representative,Teacher,-3.475,0.0337,-6.817,-0.133,True
+Salesperson,Scientist,0.0,1.0,-2.4461,2.4461,False
+Salesperson,Software Engineer,-1.0,0.9641,-3.4461,1.4461,False
+Salesperson,Teacher,-2.475,0.0,-3.5689,-1.3811,True
+Scientist,Software Engineer,-1.0,0.9959,-4.2615,2.2615,False
+Scientist,Teacher,-2.475,0.0398,-4.8938,-0.0562,True
+Software Engineer,Teacher,-1.475,0.6662,-3.8938,0.9438,False
