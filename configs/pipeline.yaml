@@ -10,6 +10,7 @@ data:
     - Age
     - Physical Activity Level
     - Stress Level
+    - Sleep Duration
   categorical_cols:
     - Gender
     - Occupation
@@ -17,7 +18,6 @@ data:
     - Blood Pressure
   target_cols:
     - Quality of Sleep
-    - Sleep Duration
 
 cleaning:
   drop_duplicates: true
