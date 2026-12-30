@@ -1,0 +1,3 @@
+Gender,n,stress_mean,stress_std,sleep_mean,sleep_std,corr_pearson
+Female,185,4.68,1.91,7.66,1.28,-0.89
+Male,189,6.08,1.3,6.97,1.0,-0.9

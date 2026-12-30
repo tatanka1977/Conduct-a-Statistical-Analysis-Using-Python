@@ -1,0 +1,5 @@
+BMI Category,n,stress_mean,stress_std,sleep_mean,sleep_std,corr_pearson
+Normal,195,5.13,1.61,7.66,0.95,-0.97
+Normal Weight,21,5.19,1.5,7.43,1.4,-0.85
+Obese,10,5.7,1.95,6.4,1.9,-0.99
+Overweight,148,5.73,1.96,6.9,1.25,-0.88
