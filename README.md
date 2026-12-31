@@ -26,9 +26,6 @@ Activate your Python virtual environment or conda environment from the repositor
 
 Install dependencies:
 
-Bash
+```bash
 pip install -r requirements.txt
-To freeze the full environment snapshot used during development:
-
-Bash
-python -m pip freeze > requirements.txt
+```
