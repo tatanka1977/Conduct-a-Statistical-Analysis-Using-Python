@@ -20,3 +20,15 @@ Conduct-a-Statistical-Analysis-Using-Python/
 │       └── sleep_quality_vs_stress_by_gender.png
 ├── requirements.txt
 └── README.md
+
+# Setup & Environment
+Activate your Python virtual environment or conda environment from the repository root.
+
+Install dependencies:
+
+Bash
+pip install -r requirements.txt
+To freeze the full environment snapshot used during development:
+
+Bash
+python -m pip freeze > requirements.txt
