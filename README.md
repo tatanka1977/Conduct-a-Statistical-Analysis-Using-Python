@@ -1,6 +1,6 @@
 # Conduct a Statistical Analysis Using Python — Sleep Health & Lifestyle Dataset
 
-Reproducible, model-free exploratory data analysis (EDA) and non-parametric hypothesis testing pipeline for the **Sleep Health and Lifestyle Dataset** (n = 374, 9 raw columns, 0 missing cells), configured via YAML and exported to CSV tables and PNG figures[cite: 3, 4, 7, 23].
+Reproducible, model-free exploratory data analysis (EDA) and non-parametric hypothesis testing pipeline for the **Sleep Health and Lifestyle Dataset** configured via YAML and exported to CSV tables and PNG figures.
 
 ## Repository Structure
 
