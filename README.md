@@ -4,7 +4,7 @@ Reproducible, model-free exploratory data analysis (EDA) and non-parametric hypo
 
 ## Repository Structure
 
-```text
+
 Conduct-a-Statistical-Analysis-Using-Python/
 ├── configs/
 │   └── pipeline.yaml
