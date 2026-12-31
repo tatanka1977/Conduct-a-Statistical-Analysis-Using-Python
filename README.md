@@ -4,7 +4,7 @@ Reproducible, model-free exploratory data analysis (EDA) and non-parametric hypo
 
 ## Repository Structure
 
-
+```text
 Conduct-a-Statistical-Analysis-Using-Python/
 ├── configs/
 │   └── pipeline.yaml
@@ -20,6 +20,7 @@ Conduct-a-Statistical-Analysis-Using-Python/
 │       └── sleep_quality_vs_stress_by_gender.png
 ├── requirements.txt
 └── README.md
+```
 
 # Setup & Environment
 Activate your Python virtual environment or conda environment from the repository root.
